@@ -1,0 +1,23 @@
+*{
+    margin: opx;
+}
+nav{display:flex;
+    justify-content: space-between;
+background-color: rgb(248, 247, 245);
+align-items: center;
+padding: 10px,30px;
+margin-left: 10%;
+margin-right: 10%;
+}
+
+div ul{display: flex;
+list-style: none;
+gap: 20px;}
+button{padding: 20px,5px;
+    background-color: rgb(21, 21, 227);
+    text:white;}
+header{
+    background-image:linear-gradient(rgb(104, 102, 102));
+    width: 3%;
+    height:;
+}
