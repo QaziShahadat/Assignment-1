@@ -8,16 +8,81 @@ align-items: center;
 padding: 10px,30px;
 margin-left: 10%;
 margin-right: 10%;
+padding-bottom: 10px;
+}
+.navigatin ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.button-container{
+     display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-div ul{display: flex;
-list-style: none;
-gap: 20px;}
-button{padding: 20px,5px;
-    background-color: rgb(21, 21, 227);
-    text:white;}
-header{
-    background-image:linear-gradient(rgb(104, 102, 102));
-    width: 3%;
-    height:;
+.div.price{display: flex;
+      list-style: none;
+      gap: 20px;}
+.list{
+    align-items: last baseline;
+}
+.STANDARD{
+    list-style: none;
+}
+.button{color: white;}
+    
+.hero-section{
+    width: 100%;
+    height: 650px;
+    background-image: url(image/banner.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 60px;
+    background-image: rgb(41, 38, 38);
+    
+}
+.hero-section.content{
+    width: 500px;
+}
+.hero-section.content.title{
+    font-size: 500px;
+    text :white;
+}
+.hero-section.content.title h1{
+   
+}
+.hero-section.content.title.subtitle{
+    font-size: 25px;
+    color: white;
+}
+.more button{
+    color: white;
+    background-color: white;
+    padding: 20px 30px;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+}
+
+.Speakers{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 10px;
+    
+}
+.price{
+    text-align: center;
+    font-weight: bold;
+}
+.price list{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.STANDARD{
+    align:left;
 }
